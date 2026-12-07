@@ -1,0 +1,65 @@
+[
+  {
+    "id": "prod-1794516094515",
+    "name": "Stop Wars Free Palestine T-Shirt",
+    "price": 10,
+    "hasSizes": true,
+    "sizePrices": {}
+  },
+  {
+    "id": "prod-1794515968063",
+    "name": "Free Palestine Embroidered Patches Iron/Sew on",
+    "price": 3.99,
+    "hasSizes": false,
+    "sizePrices": {}
+  },
+  {
+    "id": "prod-1794515862776",
+    "name": "Gaza Freedom Free Palestine Football Top",
+    "price": 15,
+    "hasSizes": true,
+    "sizePrices": {}
+  },
+  {
+    "id": "prod-1794515741275",
+    "name": "Scarf with Palestinian Flag",
+    "price": 10,
+    "hasSizes": false,
+    "sizePrices": {}
+  },
+  {
+    "id": "prod-1794515618248",
+    "name": "Keffiyeh Scarf With Palestine Flag Regular price",
+    "price": 20,
+    "hasSizes": false,
+    "sizePrices": {}
+  },
+  {
+    "id": "prod-1794515476266",
+    "name": "Palestinian Flag Printed Scarf",
+    "price": 4.89,
+    "hasSizes": false,
+    "sizePrices": {}
+  },
+  {
+    "id": "prod-1794515349435",
+    "name": "Palestine Flag Lapel Pin Badge National Country Flag Button Lapel Pin",
+    "price": 7.99,
+    "hasSizes": false,
+    "sizePrices": {}
+  },
+  {
+    "id": "prod-1794513099447",
+    "name": "Free Palestine Hoodie",
+    "price": 15,
+    "hasSizes": true,
+    "sizePrices": {}
+  },
+  {
+    "id": "prod-1794512980459",
+    "name": "Personalised Islamic Hoodies",
+    "price": 20,
+    "hasSizes": true,
+    "sizePrices": {}
+  }
+]

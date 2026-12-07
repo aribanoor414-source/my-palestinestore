@@ -1,0 +1,20 @@
+# Netlify configuration — website + Stripe backend (functions) in one deploy.
+#
+# The functions in netlify/functions are ALREADY pre-bundled (self-contained),
+# so the deploy needs NO `npm install`. There is deliberately no build command:
+# fewer moving parts on Netlify = the build cannot fail on dependency install.
+# (Editable sources are kept in netlify/functions-src for future changes.)
+
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# API paths used by the website -> Netlify Functions (same origin, no CORS).
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+  force = true
